@@ -6,7 +6,7 @@
 
 ![Montenegro](https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/2017-04-12/250m/6/10/44.jpg)
 
-Tile: (?, ?) => x=44, y=10, z=6 
+Tile: (long=?, lat=?) => (x=44, y=10, z=6)
 
 
 ## Map tile (wgs84/epsg:4326) => (long, lat)
