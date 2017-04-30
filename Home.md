@@ -4,4 +4,5 @@ Welcome to the nasa-bot wiki!
 
 # Datasets in details
 
-- [metadata file data.json](metadata)
+- [Metadata file data.json](metadata)
+- [The Global Imagery Browse Services (GIBS)](gibs)
