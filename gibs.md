@@ -9,4 +9,5 @@
 
 # Endpoints
 
-[MODIS projection](modis-projection)
+- [Tiles](tiles)
+- [MODIS projection](modis-projection)
