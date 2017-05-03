@@ -1,4 +1,4 @@
-MODIS (or Moderate Resolution Imaging Spectroradiometer) i
+MODIS (or Moderate Resolution Imaging Spectroradiometer)
 
 # Links
 - https://github.com/geometalab/pyGeoTile
