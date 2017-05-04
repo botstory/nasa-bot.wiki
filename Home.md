@@ -6,6 +6,7 @@ Welcome to the nasa-bot wiki!
 
 - [Metadata file data.json](metadata)
 - [The Global Imagery Browse Services (GIBS)](gibs)
+- [Data Recipes](https://earthdata.nasa.gov/user-resources/data-recipes)
 
 # Useful information
 - A-Train - satellites fly in a some sequence, called A-Train. *Six satellites currently fly in the A-Train: OCO-2, GCOM-W1, [Aqua](https://aqua.nasa.gov/), CALIPSO, CloudSat, and Aura. On November 16, 2011, PARASOL was lowered to 9.5 km under the A-Train and on December 18, 2013 PARASOL ceased operation, fully exiting the A-Train.* <https://atrain.gsfc.nasa.gov/>
