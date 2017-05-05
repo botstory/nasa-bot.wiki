@@ -10,6 +10,8 @@ MODIS (or Moderate Resolution Imaging Spectroradiometer)
 
 ('lat': 42.430794, 'long': 18.69983, 'zoom': 6) => Tile: (x=44, y=10)
 
+- ❓  https://gist.github.com/tucotuco/1193577
+
 ## Map (long, lat, zoom) => tile (Web Mercator - EPSG:3857) => (long, lat, zoom)
 http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames#Lon..2Flat._to_tile_numbers_2
 
