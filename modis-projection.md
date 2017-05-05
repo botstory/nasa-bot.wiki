@@ -14,3 +14,6 @@ Tile: (long=?, lat=?) => (x=44, y=10, z=6)
 'lat': 42.430794, 'long': 18.69983
 
 ## Map tile (wgs84/epsg:4326) => (long, lat)
+
+## Map (long, lat) => tile (Web Mercator - EPSG:3857) => (long, lat)
+http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames#Lon..2Flat._to_tile_numbers_2
