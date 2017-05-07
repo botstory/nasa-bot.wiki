@@ -25,3 +25,4 @@ http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames#Lon..2Flat._to_tile_numb
 
 ### WGS84 (EPSG:4326)
 ### Mercator (EPSG:3857)
+- https://developers.google.com/maps/documentation/javascript/examples/map-coordinates
