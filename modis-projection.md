@@ -3,6 +3,7 @@ MODIS (or Moderate Resolution Imaging Spectroradiometer)
 # Links
 - https://github.com/geometalab/pyGeoTile
 - https://github.com/jswhit/pyproj
+- http://www.movable-type.co.uk/scripts/latlong-os-gridref.html Convert between Latitude/Longitude & OS National Grid References - Example in js
 
 ## Map (long, lat, zoom) => tiles (wgs84/epsg:4326) => (long, lat, zoom)
 - [World Geodetic System (WGS)](https://en.wikipedia.org/wiki/World_Geodetic_System)
