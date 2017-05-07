@@ -5,6 +5,7 @@ MODIS (or Moderate Resolution Imaging Spectroradiometer)
 - https://github.com/jswhit/pyproj
 
 ## Map (long, lat, zoom) => tiles (wgs84/epsg:4326) => (long, lat, zoom)
+- [World Geodetic System (WGS)](https://en.wikipedia.org/wiki/World_Geodetic_System)
 
 ![Montenegro in EPSG4326](https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/2017-04-01/250m/7/21/88.jpg)
 
