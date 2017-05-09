@@ -26,3 +26,12 @@ http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames#Lon..2Flat._to_tile_numb
 ### WGS84 (EPSG:4326)
 ### Mercator (EPSG:3857)
 - https://developers.google.com/maps/documentation/javascript/examples/map-coordinates
+
+## Unofficial API
+One of winner of Space Apps Challenge 2017 [SmokeAlert](https://github.com/NetBUG/smokealert) uses unofficial API:
+
+```
+https://gibs.earthdata.nasa.gov/image-download?TIME=%DATE%&extent=%COORD%&epsg=4326&layers=%LAYERS%&opacities=1,1&worldfile='+('false' if bTiff else 'true')+'&format=image/geotiff&width=%W%&height=%H%
+```
+
+NASA team [doesn't bother](https://github.com/nasa-gibs/onearth/issues/53#issuecomment-300170651) it.
