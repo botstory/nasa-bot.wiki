@@ -1,0 +1,1 @@
+- [Katherine Scott Python from Space Analyzing Open Satellite Imagery Using the Python Ecosystem (PyCon 2017)](https://www.youtube.com/watch?v=rUUgLsspTZA)
