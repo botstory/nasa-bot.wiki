@@ -7,9 +7,13 @@ Welcome to the nasa-bot wiki!
 
 # Datasets in details
 
+- [Data Recipes](https://earthdata.nasa.gov/user-resources/data-recipes)
 - [Metadata file data.json](metadata)
 - [The Global Imagery Browse Services (GIBS)](gibs)
-- [Data Recipes](https://earthdata.nasa.gov/user-resources/data-recipes)
+
+# Machine Learning
+
+- [Labeled DataSets](labeled-datasets) 
 
 # User stories
 - [Direct request of existing images dataset](user-story-request-dataset)
