@@ -11,6 +11,9 @@ Welcome to the nasa-bot wiki!
 - [Metadata file data.json](metadata)
 - [The Global Imagery Browse Services (GIBS)](gibs)
 
+## NonNASA Data
+- TODO: get here [Katherine Scott Python from Space Analyzing Open Satellite Imagery Using the Python Ecosystem](https://youtu.be/rUUgLsspTZA?t=408)
+
 # Machine Learning
 
 - [Labeled DataSets](labeled-datasets) 
