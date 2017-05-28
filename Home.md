@@ -18,6 +18,10 @@ Welcome to the nasa-bot wiki!
 
 - [Labeled DataSets](labeled-datasets) 
 
+# Tools
+
+- https://github.com/ellisonbg/ipyleaflet A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
+
 # User stories
 - [Direct request of existing images dataset](user-story-request-dataset)
 
