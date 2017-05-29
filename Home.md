@@ -14,6 +14,7 @@ Welcome to the nasa-bot wiki!
 ## NonNASA Data
 - TODO: get here [Katherine Scott Python from Space Analyzing Open Satellite Imagery Using the Python Ecosystem](https://youtu.be/rUUgLsspTZA?t=408)
 - https://www.planet.com/docs/
+  - [Open California](https://www.planet.com/products/open-california/)
 - [digital globe](https://www.digitalglobe.com/opendata) - *DigitalGlobe is committed to helping everyone See A Better World™ by providing accurate high-resolution satellite imagery to support disaster recovery in the wake of large-scale natural disasters.*
 
 # Machine Learning
