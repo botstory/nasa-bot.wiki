@@ -23,6 +23,7 @@ Welcome to the nasa-bot wiki!
 - [Labeled DataSets](labeled-datasets) 
 
 # Libs
+- [geojson](http://geojson.io/) - online editor for geojson
 - https://github.com/ellisonbg/ipyleaflet A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
 - [osgeo](https://pypi.python.org/pypi/GDAL) [gdal](http://www.gdal.org/index.html) wrapper.
 > This Python package and extensions are a number of tools for programming and 
