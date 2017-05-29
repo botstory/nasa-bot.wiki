@@ -25,6 +25,7 @@ Welcome to the nasa-bot wiki!
 # Libs
 - [geojson](http://geojson.io/) - online editor for geojson
 - https://github.com/ellisonbg/ipyleaflet A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
+- [openCV](https://github.com/skvark/opencv-python)
 - [osgeo](https://pypi.python.org/pypi/GDAL) [gdal](http://www.gdal.org/index.html) wrapper.
 > This Python package and extensions are a number of tools for programming and 
 manipulating the GDAL_ Geospatial Data Abstraction Library. Actually, it is 
@@ -37,6 +38,7 @@ bindings for GDAL and OGR. Generally speaking the classes and methods mostly
 match those of the GDAL and OGR C++ classes. There is no Python specific 
 reference documentation, but the `GDAL API Tutorial`_ includes Python examples.
 - https://github.com/mapbox/rasterio reads and writes geospatial raster datasets
+- [skimage](http://scikit-image.org/) scikit-image is a collection of algorithms for image processing. 
 - [shapely](https://github.com/Toblerity/Shapely) Manipulation and analysis of geometric objects in the Cartesian plane.
 > It is based on the widely deployed GEOS (the engine of PostGIS) and JTS (from which GEOS is ported) libraries.
 
