@@ -22,9 +22,9 @@ Welcome to the nasa-bot wiki!
 
 - [Labeled DataSets](labeled-datasets) 
 
-# Tools
-
+# Libs
 - https://github.com/ellisonbg/ipyleaflet A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
+- https://github.com/mapbox/rasterio reads and writes geospatial raster datasets
 
 # User stories
 - [Direct request of existing images dataset](user-story-request-dataset)
