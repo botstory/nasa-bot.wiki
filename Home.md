@@ -13,6 +13,7 @@ Welcome to the nasa-bot wiki!
 
 ## NonNASA Data
 - TODO: get here [Katherine Scott Python from Space Analyzing Open Satellite Imagery Using the Python Ecosystem](https://youtu.be/rUUgLsspTZA?t=408)
+- https://www.planet.com/docs/
 
 # Machine Learning
 
