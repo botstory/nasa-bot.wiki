@@ -1,4 +1,5 @@
 some terminology
+- **geotiff** - tiff of geo data
 - **remote sensing** - satellite images
 - **ortho-rectification** - process of lining up images to a base map, and correcting distortion
 - **nadir angle** - how far off the satellite is from normal to the earth's surface
