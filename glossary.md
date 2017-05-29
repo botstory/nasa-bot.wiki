@@ -7,4 +7,4 @@ some terminology
 - **DEM** - digital elevation map - the height of any place on Earth
 
 # Sources
-- [Katherine Scott Python from Space Analyzing Open Satellite Imagery Using the Python Ecosystem from PyCon 2017](https://www.youtube.com/watch?v=rUUgLsspTZA)
+- [Katherine Scott Python from Space Analyzing Open Satellite Imagery Using the Python Ecosystem from PyCon 2017](https://youtu.be/rUUgLsspTZA?t=517)
