@@ -30,5 +30,8 @@ Welcome to the nasa-bot wiki!
 - A-Train - satellites fly in a some sequence, called A-Train. *Six satellites currently fly in the A-Train: OCO-2, GCOM-W1, [Aqua](https://aqua.nasa.gov/), CALIPSO, CloudSat, and Aura. On November 16, 2011, PARASOL was lowered to 9.5 km under the A-Train and on December 18, 2013 PARASOL ceased operation, fully exiting the A-Train.* <https://atrain.gsfc.nasa.gov/>
 ![A-Train](https://atrain.gsfc.nasa.gov/images/A-Train2013_Web_sm.jpg)
 
+# Other data challenges 
+- [Planet: Understanding the Amazon from Space](https://www.kaggle.com/c/planet-understanding-the-amazon-from-space/data) - Use satellite data to track the human footprint in the Amazon rainforest
+
 # Other
 - [gis tools](gis-tools)
