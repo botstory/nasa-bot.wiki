@@ -1,6 +1,7 @@
 Welcome to the nasa-bot wiki!
 
 - [Awesome List of NASA Space Apps Challenge 2017](https://gist.github.com/hyzhak/2586979d8951a6ec508faa58191395fe)
+- [Glossary](glossary)
 - [How to process NASA data](how-to-process-nasa-data)
 - [List of GIS animation](gis-animation-list)
 - [Space Bots](space-bots)
