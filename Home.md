@@ -24,6 +24,8 @@ Welcome to the nasa-bot wiki!
 
 # Libs
 - [geojson](http://geojson.io/) - online editor for geojson
+- [geopandas](http://geopandas.org/) 
+> extends the datatypes used by pandas to allow spatial operations on geometric types. Geometric operations are performed by shapely. Geopandas further depends on fiona for file access and descartes and matplotlib for plotting.
 - https://github.com/ellisonbg/ipyleaflet A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
 - [openCV](https://github.com/skvark/opencv-python)
 - [osgeo](https://pypi.python.org/pypi/GDAL) [gdal](http://www.gdal.org/index.html) wrapper.
