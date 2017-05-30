@@ -23,6 +23,7 @@ Welcome to the nasa-bot wiki!
 - [Labeled DataSets](labeled-datasets) 
 
 # Libs
+- [basemap](https://basemaptutorial.readthedocs.io/en/latest/) matplotlib extension for creating maps
 - [geojson](http://geojson.io/) - online editor for geojson
 - [geopandas](http://geopandas.org/) 
 > extends the datatypes used by pandas to allow spatial operations on geometric types. Geometric operations are performed by shapely. Geopandas further depends on fiona for file access and descartes and matplotlib for plotting.
