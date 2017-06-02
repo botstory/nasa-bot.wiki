@@ -1,7 +1,5 @@
 Welcome to the nasa-bot wiki!
 
-- [Awesome List of NASA Space Apps Challenge 2017](https://gist.github.com/hyzhak/2586979d8951a6ec508faa58191395fe)
-- [NASA Space Apps Challenge 2017 Nominations](space-apps-challenge-2017-nominations)
 - [Glossary](glossary)
 - [How to process NASA data](how-to-process-nasa-data)
 - [List of GIS animation](gis-animation-list)
@@ -22,6 +20,11 @@ Welcome to the nasa-bot wiki!
 # Machine Learning
 
 - [Labeled DataSets](labeled-datasets) 
+
+# NASA Space Apps Challenge 2017
+- 😎 [Awesome List](https://gist.github.com/hyzhak/2586979d8951a6ec508faa58191395fe)
+- 🏆 [Nominations](space-apps-challenge-2017-nominations)
+
 
 # Libs
 - [basemap](https://basemaptutorial.readthedocs.io/en/latest/) matplotlib extension for creating maps
